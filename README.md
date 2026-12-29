@@ -34,7 +34,7 @@ Real profit, after losses are made up, is split 80 to 20: most buys the token ba
 | --- | --- |
 | **Separate vaults** | Every token has its own. A loss in one does not touch the others |
 | **No withdrawals by the bot** | It chooses when to trade. It has no way to send funds to itself |
-| **Fixed terms** | Markets, direction, leverage and the creator's share cannot change after launch |
+| **Fixed terms** | Markets, direction, leverage, strategy and the creator's share cannot change after launch |
 | **5x at most** | With isolated margin only |
 | **A way out** | If the bot goes silent, anyone can close positions, and creators can take their fees back |
 

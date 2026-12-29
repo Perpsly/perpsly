@@ -44,7 +44,7 @@ The token is only bought back with money the positions made, so there are no buy
 ## Positions
 
 A creator picks one to ten markets and sets a direction, a leverage and a share of new margin for each. The shares make 100% and cannot change later. Profit, losses and the exchange's smallest order size move the real division away from them over time.
-One strategy covers all positions. It only decides how they are run:
+One strategy covers all positions. It is part of the terms, so it cannot change after launch, and it only decides how they are run:
 
 | Strategy | In positions at once | Kept for dips | Dip buys | Takes profit |
 | --- | --- | --- | --- | --- |
