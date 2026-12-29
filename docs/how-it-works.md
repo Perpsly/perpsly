@@ -34,7 +34,7 @@ Profit is not charged. All of it goes to buybacks.
 
 ## Positions
 
-A creator picks one to ten markets with a direction and leverage for each, and one strategy for all of them. The strategy sets how much of the fees buys the token back right away, how much waits in reserve for dips, and when part of a winning position is closed.
+A creator picks one to ten markets and sets a direction, a leverage and a share of new margin for each. The shares make 100% and cannot change later. Profit, losses and the exchange's smallest order size move the real division away from them over time. One strategy covers all positions. The strategy sets how much of the fees buys the token back right away, how much waits in reserve for dips, and when part of a winning position is closed.
 
 Hyperliquid does not accept orders under $10, so the first position opens once a token has earned enough fees.
 

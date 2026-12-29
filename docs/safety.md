@@ -23,7 +23,7 @@ The contracts are a prototype. They have been reviewed by the team that wrote th
 
 - **Liquidation.** Leveraged positions can lose everything put into them. A market can move faster than any strategy reacts.
 - **A stolen bot key.** A thief could not withdraw, but could lose money through bad trades: up to about 15% of a vault's capital a day at 5x, until the key is replaced.
-- **Strategy rules run off chain.** Taking profit and buying dips are decided by the bot. The contracts do not enforce them.
+- **Strategy rules run off chain.** Taking profit, buying dips and dividing money between markets are done by the bot. The contracts do not enforce them.
 - **Other systems.** Perpsly depends on Montra, Relay, Elysium's bridge and Hyperliquid. A failure in one of them can delay or lock funds.
 - **Bugs.** Tests and reviews find many mistakes, never all of them.
 
