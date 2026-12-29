@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.webp" alt="Perpsly. Trading fees open perp positions. Profit buys the token back and burns it." width="100%">
+  <img src="assets/header.webp" alt="Perpsly. Leveraged token launchpad. Built on Elysium and Hyperliquid." width="100%">
 </p>
 
 <p align="center">
@@ -9,10 +9,10 @@
   <a href="brand/README.md"><b>Brand</b></a>
 </p>
 
-Perpsly is a launchpad for tokens on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When positions make a profit, most of it buys the token back and burns it.
+Perpsly is a leveraged token launchpad on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When positions make a profit, most of it buys the token back and burns it.
 
 > [!NOTE]
-> **In development.** Nothing is live and there is no token to buy. The website is a closed preview.
+> **In development.** Nothing is live and there is no token to buy. The full website is a closed preview.
 
 ## How it works
 
