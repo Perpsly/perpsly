@@ -9,7 +9,7 @@
   <a href="brand/README.md"><b>Brand</b></a>
 </p>
 
-Perpsly is a launchpad for tokens on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When a position makes a profit, the profit buys the token back and burns it.
+Perpsly is a launchpad for tokens on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When positions make a profit, most of it buys the token back and burns it.
 
 > [!NOTE]
 > **In development.** Nothing is live and there is no token to buy. The website is a closed preview.
@@ -22,9 +22,11 @@ A creator launches a new token through [Montra](https://montramarkets.xyz) or co
 
 ## Where the fees go
 
-<img src="assets/fees.webp" alt="$1,000 traded at a 1% fee pays $10.00. Montra keeps $4.00, the token gets $4.50 for positions and buybacks, the creator $0.90 at a 15% share, and Perpsly $0.60." width="100%">
+<img src="assets/fees.webp" alt="$1,000 traded at a 3% fee pays $30.00. Montra keeps $4.00, $23.40 goes to the token's positions and $2.60 to Perpsly. Of later profit, 80% burns the token and 20% goes to its creator." width="100%">
 
-Perpsly takes a tenth of the fees that reach a vault and nothing from profit. The creator's share is set once, at launch, and shown on the token's page.
+Perpsly takes a tenth of the fees that reach a vault and nothing from profit. The rest goes to the positions, unless the creator chose at launch to keep a part. That choice is fixed and shown on the token's page.
+
+Real profit, after losses are made up, is split 80 to 20: most buys the token back and burns it, the rest rewards the creator.
 
 ## What the contracts enforce
 

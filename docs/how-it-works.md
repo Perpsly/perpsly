@@ -15,7 +15,7 @@ Every token has two contracts, and their addresses follow from the token's terms
 
 | Contract | Network | Job |
 | --- | --- | --- |
-| FeeVault | Elysium | Collects and splits the fees, buys the token back and burns it |
+| FeeVault | Elysium | Collects and splits the fees and the profit, buys the token back and burns it |
 | TradeVault | HyperEVM | Owns the Hyperliquid account and places every order |
 
 The part of the fees meant for positions reaches the Hyperliquid account through [Relay](https://relay.link), usually within seconds. The official bridge is the fallback and takes about a day.
@@ -27,14 +27,32 @@ The creator picks a trading fee on Montra from 1% to 10%. Montra keeps 0.4% of t
 | Part | Share of vault fees |
 | --- | --- |
 | Perpsly | 10% |
-| Creator | 0% to 30%, fixed at launch |
-| Token | The rest, for positions, the reserve and buybacks |
+| Creator | 0% unless the creator chose more at launch, up to 90% |
+| Positions | The rest |
 
-Profit is not charged. All of it goes to buybacks.
+## Profit
+
+Losses are made up first. What is left is real profit, and Perpsly takes nothing from it.
+
+| Part | Share of real profit |
+| --- | --- |
+| Buys the token back and burns it | 80% |
+| Creator | 20% |
+
+The token is only bought back with money the positions made, so there are no buybacks before the first profit.
 
 ## Positions
 
-A creator picks one to ten markets and sets a direction, a leverage and a share of new margin for each. The shares make 100% and cannot change later. Profit, losses and the exchange's smallest order size move the real division away from them over time. One strategy covers all positions. The strategy sets how much of the fees buys the token back right away, how much waits in reserve for dips, and when part of a winning position is closed.
+A creator picks one to ten markets and sets a direction, a leverage and a share of new margin for each. The shares make 100% and cannot change later. Profit, losses and the exchange's smallest order size move the real division away from them over time.
+One strategy covers all positions. It only decides how they are run:
+
+| Strategy | In positions at once | Kept for dips | Dip buys | Takes profit |
+| --- | --- | --- | --- | --- |
+| Steady | 75% | 25% | 6, add margin | 33% at +15% |
+| Balanced | 80% | 20% | 4, first buy more, then add margin | 20% at +25% |
+| Degen | 100% | None | None | 10% at +100% |
+
+A creator can also set these numbers by hand.
 
 Hyperliquid does not accept orders under $10, so the first position opens once a token has earned enough fees.
 
