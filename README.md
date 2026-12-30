@@ -7,6 +7,7 @@
   <a href="https://x.com/perpsly_app"><b>X</b></a> &nbsp;·&nbsp;
   <a href="docs/how-it-works.md"><b>How it works</b></a> &nbsp;·&nbsp;
   <a href="docs/safety.md"><b>Safety and risks</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Perpsly/perpsly-contracts"><b>Contracts</b></a> &nbsp;·&nbsp;
   <a href="brand/README.md"><b>Brand</b></a>
 </p>
 
@@ -49,7 +50,7 @@ These limits reduce risk. They do not remove it: positions can be liquidated, an
 - [x] Test with real funds on mainnet
 - [x] Contracts deployed on Elysium and HyperEVM
 - [ ] Trading bot live
-- [ ] Contract source published
+- [x] [Contract source published](https://github.com/Perpsly/perpsly-contracts)
 - [ ] Launch
 
 ## License
