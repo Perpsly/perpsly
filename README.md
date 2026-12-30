@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://perpsly.app"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/perpsly_app"><b>X</b></a> &nbsp;·&nbsp;
   <a href="docs/how-it-works.md"><b>How it works</b></a> &nbsp;·&nbsp;
   <a href="docs/safety.md"><b>Safety and risks</b></a> &nbsp;·&nbsp;
   <a href="brand/README.md"><b>Brand</b></a>
@@ -12,7 +13,7 @@
 Perpsly is a leveraged token launchpad on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When positions make a profit, most of it buys the token back and burns it.
 
 > [!NOTE]
-> **In development.** Nothing is live and there is no token to buy. The full website is a closed preview.
+> **Launching soon.** The contracts are on mainnet, the website is still a closed preview. There is no PERPSLY token yet. Anything sold under that name now is fake. News comes only from [@perpsly_app](https://x.com/perpsly_app).
 
 ## How it works
 
@@ -43,10 +44,11 @@ These limits reduce risk. They do not remove it: positions can be liquidated, an
 ## Status
 
 - [x] Vault contracts, tested against copies of the live networks
-- [x] Internal review
+- [x] Internal review, in two rounds
 - [x] Website preview with live markets and wallets
-- [ ] Test with real funds on mainnet
-- [ ] Trading bot
+- [x] Test with real funds on mainnet
+- [x] Contracts deployed on Elysium and HyperEVM
+- [ ] Trading bot live
 - [ ] Contract source published
 - [ ] Launch
 

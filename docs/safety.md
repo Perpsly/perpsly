@@ -1,6 +1,6 @@
 # Safety and risks
 
-The contracts are a prototype. They have been reviewed by the team that wrote them and have **not** been audited by anyone independent.
+The contracts are on mainnet. They have been reviewed by the team that wrote them and have **not** been audited by anyone independent.
 
 ## Who can do what
 
@@ -27,8 +27,18 @@ The contracts are a prototype. They have been reviewed by the team that wrote th
 - **Other systems.** Perpsly depends on Montra, Relay, Elysium's bridge and Hyperliquid. A failure in one of them can delay or lock funds.
 - **Bugs.** Tests and reviews find many mistakes, never all of them.
 
-## Before launch
+## Contracts
 
-- A test with real funds on mainnet
-- A second review round
+| Contract | Network | Address |
+| --- | --- | --- |
+| Factory | Elysium and HyperEVM | `0xef8F26241734E369039755C16dA44deB74CE7C24` |
+| FeeVault, copied for every token | Elysium | `0x39a58b720c01eD008adce61B93170f476E87e1c0` |
+| TradeVault, copied for every token | HyperEVM | `0xc068801c2D55867dE2631bfe295dca394cE4341C` |
+
+Their code cannot be changed. The first run with real funds, on 2026-12-30, opened and closed two small positions and brought the money home. It says nothing about large orders, liquidations or a busy exchange.
+
+## Still open
+
+- An independent audit
+- An owner with several signatures instead of a single wallet
 - The contract source published in full
