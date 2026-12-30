@@ -35,7 +35,9 @@ The contracts are on mainnet. They have been reviewed by the team that wrote the
 | FeeVault, copied for every token | Elysium | `0x39a58b720c01eD008adce61B93170f476E87e1c0` |
 | TradeVault, copied for every token | HyperEVM | `0xc068801c2D55867dE2631bfe295dca394cE4341C` |
 
-Their code cannot be changed, and [all of it is public](https://github.com/Perpsly/perpsly-contracts). The first run with real funds, on 2026-12-30, opened and closed two small positions and brought the money home. It says nothing about large orders, liquidations or a busy exchange.
+PLY, the launchpad's own token, is `0xB585B3976599175867B2e14aa5A457Cdd1CE592f` on Elysium.
+
+The code of the contracts cannot be changed, and [all of it is public](https://github.com/Perpsly/perpsly-contracts). The first run with real funds, on 2026-12-30, opened and closed two small positions and brought the money home. It says nothing about large orders, liquidations or a busy exchange.
 
 ## Still open
 

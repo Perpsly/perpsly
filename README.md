@@ -14,7 +14,7 @@
 Perpsly is a leveraged token launchpad on [Elysium](https://elysium.kinetiq.xyz). A token's trading fees become the margin of perpetual positions on [Hyperliquid](https://hyperliquid.xyz), picked by its creator. When positions make a profit, most of it buys the token back and burns it.
 
 > [!NOTE]
-> **The site is open** at [perpsly.app](https://perpsly.app). The launchpad's own token will be called Perpsly, with the symbol PLY. It has not launched yet, so anything sold under either name now is fake. News comes only from [@perpsly_app](https://x.com/perpsly_app).
+> **The site is open** at [perpsly.app](https://perpsly.app). The launchpad's own token is Perpsly, with the symbol **PLY**, live on Elysium since 2026-12-30. This is its only address: [`0xB585B3976599175867B2e14aa5A457Cdd1CE592f`](https://perpsly.app/token/0xb585b3976599175867b2e14aa5a457cdd1ce592f). Anything else under either name is fake. News comes only from [@perpsly_app](https://x.com/perpsly_app).
 
 ## How it works
 
@@ -52,7 +52,7 @@ These limits reduce risk. They do not remove it: positions can be liquidated, an
 - [x] Trading bot live
 - [x] [Contract source published](https://github.com/Perpsly/perpsly-contracts)
 - [x] Website open to everybody
-- [ ] Launch of PLY
+- [x] [Launch of PLY](https://perpsly.app/token/0xb585b3976599175867b2e14aa5a457cdd1ce592f)
 
 ## License
 
